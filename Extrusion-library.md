@@ -12,6 +12,7 @@ Extrusion library comprises a number of resources to generate extruded uprights 
 The library offers parametric designs of these parts:
 
 |                 | Uprights | Beams | Hinged extrusions | Connectors | Ceilings | Accessories |
+|-----------------|----------|-------|-------------------|------------|----------|-------------|
 | Classic         | all      | all   | all               | no         | no       | no          |
 | MAXIMA          | all      | all   | no                | no         | no       | no          |
 | OCTAuniversal   | no       | no    | no                | no         | no       | no          |
