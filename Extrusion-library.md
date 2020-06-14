@@ -26,3 +26,13 @@ Used in practice to build:
 
 - [CoreXY Octanorm](3D_printer_CoreXY_Octanorm.md)
 
+## Square profiles
+
+Square profiles are a very simple extrusion form consisting of linear walls of a cube. The following profiles have been purchased from some sellers:
+
+- **P40X70** 70 mm x40 mm , 3 mm thick walls
+
+Used in practice to build:
+
+- [P40X70](3D_printer_P40X70.md)
+
