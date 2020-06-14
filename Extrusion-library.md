@@ -3,7 +3,7 @@
 
 Extrusion library comprises a number of resources to generate extruded uprights of different geometries and sizes. The following systems are supported:
 
-![](docs/images/lib/extrusions/all.png) 
+![](images/lib/extrusions/all.png) 
 
 ## Octanorm
 
