@@ -1,11 +1,54 @@
 
 ## Extrusions library
 
-Extrusion library comprises a number of resources to generate extruded uprights of different geometries and sizes. The following systems are supported:
+Extrusion library comprises a number of resources to generate extruded uprights of different geometries and sizes. Parts are positioned in such a way that transversal section occupies X,Y plane and this pattern is extruded along Z axis.
+
+## How to use the library
+
+### `upright` module
+
+The main entry point of the extrusions library is `upright` module. It generates a 3D model of an extruded upright given metadata describing the part needed. It may be invoked as follows
+
+```
+upright(extrusion_type, length);
+```
+
+- `extrusion_type` is a vector including the following components
+  * extrusion system (e.g. `octanorm`, `vslot`, ...)
+  * model set (empty for official design files)
+  * part name
+  * reference part name for extrusion section, in case of alternate configurations
+  * path to DXF file for extrusion section, or empty if a module renders the whole extrusion instead
+  * layer name in DXF file for extrusion section, or empty if all layers render the whole extrusion instead
+  * width of the bounding box of the extrusion section
+  * height of the bounding box of the extrusion section
+  * (default) part length
+  * system specific metadata
+- `length` extrusion dimension along Z axis
+
+### Metadata access functions
+
+The following functions expose extrusion metadata in a portable way across versions.
+
+```
+function extrusion_origin(extrusion)
+function extrusion_part(extrusion)
+function extrusion_refpart(extrusion)
+function extrusion_dxf_data(extrusion)
+function extrusion_hasdxf(extrusion)
+function extrusion_width(extrusion)
+function extrusion_height(extrusion)
+function extrusion_length(extrusion)
+function extrusion_details(extrusion)
+```
+
+## Supported extrusion systems
+
+The following systems are supported:
 
 ![](images/lib/extrusions/all.png) 
 
-## Octanorm
+### Octanorm
 
 [Octanorm](https://octanorm.com) is the pioneer of exhibition construction systems. As a quality leader in system components, OCTANORM has been developing and marketing technically sophisticated products in the field of exhibition construction, interior design, presentation, cleanroom and the object area for more than 50 years.
 
@@ -26,7 +69,7 @@ Used in practice to build:
 
 - [CoreXY Octanorm](3D_printer_CoreXY_Octanorm.md)
 
-## Square profiles
+### Square profiles
 
 Square profiles are a very simple extrusion form consisting of linear walls of a cube. The following profiles have been purchased from some sellers:
 
