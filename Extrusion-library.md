@@ -56,8 +56,8 @@ The library offers parametric designs of these parts:
 
 |                 | Uprights | Beams | Hinged extrusions | Connectors | Ceilings | Accessories |
 |-----------------|----------|-------|-------------------|------------|----------|-------------|
-| Classic         | all      | all   | all               | no         | no       | no          |
-| MAXIMA          | all      | all   | no                | no         | no       | no          |
+| Classic         | `S206`, `S308`, `S303`, `S302`, `S100`, `S110`, `S108`, `S118`, `S128`, `S201`, `S203`, `S500`, `S408`       | `Z310`, `Z303`, `Z308`, `Z300`, `Z402`, `Z400`, `Z460`, `Z110`, `Z160` | `S250`, `S251`, `S252`, `S253`               | no         | no       | no          |
+| MAXIMA          | `M1000`, `M1001`, `M1002`, `M1003`, `M1005`, `M1007`, `M1009`, `S380`, `W908`, `Z4400`, `M1068`, `M1010`, `M1082`, `M1020`, `M1018`, `M1019`, `M1105`, `M1063`, `M1070`, `M1222`, `M1320`, `M1025`, `M1091`,  `M225`, `M226`, `M230`, `M1340`, `M1052`      | `M770`, `S6105`   | no                | no         | no       | no          |
 | OCTAuniversal   | no       | no    | no                | no         | no       | no          |
 | OCTAwall        | no       | no    | no                | no         | no       | no          |
 | OCTAwall custom | no       | no    | no                | no         | no       | no          |
