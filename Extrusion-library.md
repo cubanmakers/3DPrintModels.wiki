@@ -46,7 +46,7 @@ function extrusion_details(extrusion)
 
 The following systems are supported:
 
-![](images/lib/extrusions/all.png) 
+![All supported extrusions](images/lib/extrusions/all.png) 
 
 ### Octanorm
 
@@ -65,6 +65,12 @@ The library offers parametric designs of these parts:
 | OCTAmesh        | no       | no    | no                | no         | no       | no          |
 | OCTAlumina      | no       | no    | no                | no         | no       | no          |
 
+#### System-specific metadata
+
+All extrusions generated using DXF 2D files. No extra metadata required.
+
+#### Applications
+
 Used in practice to build:
 
 - [CoreXY Octanorm](3D_printer_CoreXY_Octanorm.md)
@@ -74,6 +80,14 @@ Used in practice to build:
 Square profiles are a very simple extrusion form consisting of linear walls of a cube. The following profiles have been purchased from some sellers:
 
 - **P40X70** 70 mm x40 mm , 3 mm thick walls
+
+#### System-specific metadata
+
+Extrusions rendered by `render_square` module. System-specific metadata supplied in consists in a vector containig the following parameters
+
+- Laminar extrusion width.
+
+#### Applications
 
 Used in practice to build:
 
