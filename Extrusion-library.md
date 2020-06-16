@@ -3,6 +3,8 @@
 
 Extrusion library comprises a number of resources to generate extruded uprights of different geometries and sizes. Parts are positioned in such a way that transversal section occupies X,Y plane and this pattern is extruded along Z axis.
 
+![All supported extrusions](images/lib/extrusions/all.png) 
+
 ## How to use the library
 
 ### `upright` module
@@ -45,8 +47,6 @@ function extrusion_details(extrusion)
 ## Supported extrusion systems
 
 The following systems are supported:
-
-![All supported extrusions](images/lib/extrusions/all.png) 
 
 ### Octanorm
 
