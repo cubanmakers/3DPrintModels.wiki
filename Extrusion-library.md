@@ -93,3 +93,35 @@ Used in practice to build:
 
 - [P40X70](3D_printer_P40X70.md)
 
+### T-slot extrusions
+
+T-slot extrusion profiles are among the most common extrusion that can be found for sale in order to put together frames and complex structures. It is a modular system. 
+
+The library offers parametric designs of these parts (all dimensions in `mm`) :
+
+|                                   | Height | Width | Length | Corner holes | Slots       | Rendered by |
+l-----------------------------------|--------|-------|--------|--------------|-------------|-------------|
+| T1515                             | 15     | 15    | 1000   | no           | 4           | NopSCADlib  |
+| T2020                             | 20     | 20    | 1000   | no           | 4           | NopSCADlib  |
+| T2040                             | 20     | 40    | 1000   | no           | 4           | NopSCADlib  |
+| T2060                             | 20     | 60    | 1000   | no           | 4           | NopSCADlib  |
+| T2080                             | 20     | 80    | 1000   | no           | 4           | NopSCADlib  |
+| T3030                             | 30     | 30    | 1000   | no           | 4           | NopSCADlib  |
+| T3060                             | 30     | 60    | 1000   | no           | 4           | NopSCADlib  |
+| T4040                             | 40     | 40    | 1000   | no           | 4           | NopSCADlib  |
+| T4080                             | 40     | 80    | 1000   | no           | 4           | NopSCADlib  |
+| TH3030                            | 30     | 30    | 1000   | yes          | 4           | NopSCADlib  |
+| TH3060                            | 30     | 60    | 1000   | yes          | 4           | NopSCADlib  |
+| TH4040                            | 40     | 40    | 1000   | yes          | 4           | NopSCADlib  |
+| TH4080                            | 40     | 80    | 1000   | yes          | 4           | NopSCADlib  |
+
+#### System-specific metadata
+
+System-specific metafata varies according to the library used to generate the 3D models. Metadata for extrusion profiles rendered by [NopSCADlob](https://github.com/nophead/NopSCADlib) consists in inherited library metadata with a boolean flag indicating corner holes appended to it.
+
+#### Applications
+
+Used in practice to build:
+
+- [ANET A8 DIY clone](3D_printer_ANET_A8_DIY.md)
+
