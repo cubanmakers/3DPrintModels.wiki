@@ -117,7 +117,7 @@ The library offers parametric designs of these parts (all dimensions in `mm`) :
 
 #### System-specific metadata
 
-System-specific metafata varies according to the library used to generate the 3D models. Metadata for extrusion profiles rendered by [NopSCADlob](https://github.com/nophead/NopSCADlib) consists in inherited library metadata with a boolean flag indicating corner holes appended to it.
+System-specific metadata varies according to the library used to generate the 3D models. Metadata for extrusion profiles rendered by [NopSCADlib](https://github.com/nophead/NopSCADlib) consists in inherited library metadata with a boolean flag indicating corner holes appended to it.
 
 #### Applications
 
