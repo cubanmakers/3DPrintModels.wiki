@@ -33,15 +33,15 @@ upright(extrusion_type, length);
 The following functions expose extrusion metadata in a portable way across versions.
 
 ```
-function extrusion_origin(extrusion)
-function extrusion_part(extrusion)
-function extrusion_refpart(extrusion)
-function extrusion_dxf_data(extrusion)
-function extrusion_hasdxf(extrusion)
-function extrusion_width(extrusion)
-function extrusion_height(extrusion)
-function extrusion_length(extrusion)
-function extrusion_details(extrusion)
+function upright_origin(extrusion)
+function upright_part(extrusion)
+function upright_refpart(extrusion)
+function upright_dxf_data(extrusion)
+function upright_hasdxf(extrusion)
+function upright_width(extrusion)
+function upright_height(extrusion)
+function upright_length(extrusion)
+function upright_details(extrusion)
 ```
 
 ## Supported extrusion systems
