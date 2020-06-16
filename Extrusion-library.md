@@ -73,7 +73,7 @@ All extrusions generated using DXF 2D files. No extra metadata required.
 
 Used in practice to build:
 
-- [CoreXY Octanorm](3D_printer_CoreXY_Octanorm.md)
+- [CoreXY Octanorm](3D-printer:-CoreXY-Octanorm)
 
 ### Square profiles
 
@@ -91,7 +91,7 @@ Extrusions rendered by `render_square` module. System-specific metadata supplied
 
 Used in practice to build:
 
-- [P40X70](3D_printer_P40X70.md)
+- [P40X70](3D-printer:-P40X70)
 
 ### T-slot extrusions
 
@@ -123,5 +123,5 @@ System-specific metafata varies according to the library used to generate the 3D
 
 Used in practice to build:
 
-- [ANET A8 DIY clone](3D_printer_ANET_A8_DIY.md)
+- [ANET A8 DIY clone](3D-printer:-ANET-A8-DIY)
 
