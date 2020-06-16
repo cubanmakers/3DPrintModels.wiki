@@ -18,4 +18,4 @@ The key values of this project are:
 
 The following part and tool libraries are powered by [OpenSCAD](https://openscad.org):
 
-- [Extrusions library](https://github.com/cubanmakers/3DPrintModels/wiki/Extrusion-library) provides a common entry point for instantiating 3D models for well known extrusions (e.g. uprights), accessories, as well as an easy and flexible API to connect them altogether to form complex structures e.g. (machine) frames, ceilings.
+- [Extrusions library](../Library:-Extrusions) provides a common entry point for instantiating 3D models for well known extrusions (e.g. uprights), accessories, as well as an easy and flexible API to connect them altogether to form complex structures e.g. (machine) frames, ceilings.
