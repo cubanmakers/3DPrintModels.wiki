@@ -100,7 +100,7 @@ T-slot extrusion profiles are among the most common extrusion that can be found 
 The library offers parametric designs of these parts (all dimensions in `mm`) :
 
 |                                   | Height | Width | Length | Corner holes | Slots       | Rendered by |
-l-----------------------------------|--------|-------|--------|--------------|-------------|-------------|
+|-----------------------------------|--------|-------|--------|--------------|-------------|-------------|
 | T1515                             | 15     | 15    | 1000   | no           | 4           | NopSCADlib  |
 | T2020                             | 20     | 20    | 1000   | no           | 4           | NopSCADlib  |
 | T2040                             | 20     | 40    | 1000   | no           | 4           | NopSCADlib  |
