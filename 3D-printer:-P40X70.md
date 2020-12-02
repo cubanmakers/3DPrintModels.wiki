@@ -50,7 +50,7 @@ Plastic parts were based on [CubanMakers Prusa i3 3D model set](https://github.c
 
 ### Recycled components
 
-Cost: under $150.00 USD ($122.53 USD)
+Cost: $0.00
 
 Most of the following were obtained out of dot matrix printers. 
 
@@ -59,6 +59,9 @@ Most of the following were obtained out of dot matrix printers.
 | TBD    |          |          |             |        | 
 
 ### Imported components
+
+Cost: under $150.00 USD ($122.53 USD)
+
 Para los componentes que estamos obligado a importar, el modo de obtenerlos dependerá de cada quién, pasando por la ayuda de amigos o familiares, en alguna de estas regiones del mundo, a los que le haremos llegar dicha lista y esperemos que nos puedan ayudar. Tal vez sea bueno que distribuyamos el listado entre varios amigos o familiares o que le pidas a cada uno algo diferente, tu sabrás. Lamentablemente no te puedo ayudar en eso, o sí, claro,  te puedo dar la lista...
 
 Esta lista está basada en mi experiencia personal, por lo que puedes encontrar listas algo diferentes si sigues otro tutorial parecido. En la columna "Fuente' aporto el vínculo a los productos que compré por ser los más económicos que puede encontrar. Si puedes comprar mejores, adelante, esto es sólo una referencia.
