@@ -62,9 +62,7 @@ Most of the following were obtained out of dot matrix printers.
 
 Cost: under $150.00 USD ($122.53 USD)
 
-Para los componentes que estamos obligado a importar, el modo de obtenerlos dependerá de cada quién, pasando por la ayuda de amigos o familiares, en alguna de estas regiones del mundo, a los que le haremos llegar dicha lista y esperemos que nos puedan ayudar. Tal vez sea bueno que distribuyamos el listado entre varios amigos o familiares o que le pidas a cada uno algo diferente, tu sabrás. Lamentablemente no te puedo ayudar en eso, o sí, claro,  te puedo dar la lista...
-
-Esta lista está basada en mi experiencia personal, por lo que puedes encontrar listas algo diferentes si sigues otro tutorial parecido. En la columna "Fuente' aporto el vínculo a los productos que compré por ser los más económicos que puede encontrar. Si puedes comprar mejores, adelante, esto es sólo una referencia.
+For components in need of being imported, this list is based on personal experience. Hence there's room for additions and improvements. If you find out better alternatives for components, go ahead! Information below is only provided as a reference.
 
 | Image  | Qty      | Product  | Description | Price (USD) |
 |--------|----------|----------|-------------|-------------|
